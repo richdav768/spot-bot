@@ -1,8 +1,6 @@
 name: Spot Swing Bot
 
 on:
-  schedule:
-    - cron: "3,18,33,48 * * * *"   # tiap 15 menit, 3 menit setelah candle ditutup
   workflow_dispatch:
     inputs:
       perintah:
